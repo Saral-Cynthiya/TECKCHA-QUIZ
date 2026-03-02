@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TECKCHA QUIZ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container" id="startBox">
+    <h1>TECKCHA QUIZ</h1>
+    <p class="tagline">Technology Challenge Quiz</p>
+
+    <input type="text" id="name" placeholder="Enter Participant Name">
+    <button onclick="startQuiz()">Start Quiz</button>
+  </div>
+
+  <div class="quiz-box hidden" id="quizBox">
+    <h2 id="question"></h2>
+    <div id="options"></div>
+    <p id="feedback"></p>
+    <button onclick="nextQuestion()">Next</button>
+    <p id="timer"></p>
+  </div>
+
+  <div class="container hidden" id="resultBox">
+    <h1>🎉 Congratulations</h1>
+    <p id="finalMsg"></p>
+    <button onclick="location.reload()">Restart Quiz</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
